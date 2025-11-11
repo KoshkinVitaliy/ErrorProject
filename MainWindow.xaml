@@ -1,0 +1,27 @@
+﻿<Window x:Class="ErrorProject.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Обучающий проект с ошибками" Height="450" Width="600">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="10">
+            <TextBlock Text="Демонстрация различных ошибок" FontSize="16" FontWeight="Bold"/>
+            <Button x:Name="btnCalculate" Content="Вычислить" Click="Button_Click" Width="100"/>
+            <TextBox x:Name="txtInput" Text="Введите число"/>
+        </StackPanel>
+
+        <ListBox Grid.Row="1" x:Name="lstResults" Margin="10"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal">
+            <Button Content="Ошибка NullReference" Click="btnNullReference_Click"/>
+            <Button Content="Ошибка форматирования" Click="btnFormat_Click"/>
+            <Button Content="Ошибка индекса" Click="btnIndex_Click"/>
+            <Button Content="Ошибка файла" Click="btnFile_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
